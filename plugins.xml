@@ -126,10 +126,10 @@
     </pyqgis_plugin>
 
     <!-- Metadata for QGIS Target -->
-    <pyqgis_plugin name="QGIS Target" version="1.13">
-        <description>In-place Erase and Erase Outside clipping tool (with Set Target feature)</description>
-        <about>Lets user set features as targets and clip them with selected objects (erase/erase outside). Compatible with QGIS 3.x and 4.x. Added disaggregate function as of v1.04 and Fit Target v1.05 (preview).</about>
-        <version>1.13</version>
+    <pyqgis_plugin name="QGIS Target" version="1.16">
+        <description>EST: MapInfo stiilis kohapealne vektorkihi muutmine (sihtmärgi lõikamine, poolitamine, ühendamine ja piiride jälgimine). | ENG: MapInfo-style in-place vector editing (erase, split, dissolve, fit, and edge tracing).</description>
+        <about>EST: Võimaldab määrata objektid sihtmärgiks ja muuta neid otse kihil ilma uusi kihte loomata: kattuvate või väliste osade kustutamine, joonte või polügoonidega poolitamine, osadeks lahutamine, ühendamine, piiride sobitamine ning MapInfo stiilis piiri jälgimine (Shift = lühem tee, Ctrl = pikem tee). Toetab QGIS 3.x ja 4.x versioone (EST/ENG keel). | ENG: Lets you set features as targets and edit them directly in place without creating temporary layers: erase, erase outside, split with lines or polygons, disaggregate, dissolve, fit boundaries, and MapInfo-style edge tracing (Shift = shorter path, Ctrl = longer path). Compatible with QGIS 3.x and 4.x (EST/ENG UI).</about>
+        <version>1.16</version>
         <qgis_minimum_version>3.0</qgis_minimum_version>
         <qgis_maximum_version>4.99</qgis_maximum_version>
         <download_url>https://saaru1.github.io/Urmo-QGIS-pluginad/qgis_target_vertex.zip</download_url>
