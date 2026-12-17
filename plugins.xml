@@ -138,10 +138,10 @@
     </pyqgis_plugin>
         
     <!-- Metadata for QGIS TAB Exporter -->
-    <pyqgis_plugin name="QGIS TAB Exporter" version="1.10">
+    <pyqgis_plugin name="QGIS TAB Exporter" version="1.1.0">
         <description>Ekspordi QGISst TAB formaati ilma geomeetria nihketa/QGIS shift-free TAB exporter</description>
         <about>Ekspordib vektorkihid MapInfo TAB formaati L-EST97 (EPSG:3301) piiridega, vältides koordinaatide nihkumist. Toetab hulgieksporti, kohandatavaid failinimesid ja automaatset nihkekontrolli./Prevents coordinate shifting by enforcing MapInfo compliant bounds.</about>
-        <version>1.10</version>
+        <version>1.1.0</version>
         <qgis_minimum_version>3.10</qgis_minimum_version>
         <qgis_maximum_version>4.99</qgis_maximum_version>
         <download_url>https://saaru1.github.io/Urmo-QGIS-pluginad/ExtractTabExporter.zip</download_url>
