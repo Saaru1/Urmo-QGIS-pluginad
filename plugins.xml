@@ -14,10 +14,10 @@
     </pyqgis_plugin>
         
         <!-- Metadata for Natura Topo Kontroll -->
-<pyqgis_plugin name="Natura Topo Kontroll" version="1.9.1">
+<pyqgis_plugin name="Natura Topo Kontroll" version="1.9.2">
     <description>MapInfo Check Regions ja EELIS geomeetriate kontrolli loogikat jäljendav topoloogia, WFS ja Exceli ID-kontrolli tööriist.</description>
     <about>Täiustatud WFS plokk-päringute, veakäsitluse ja MapInfo topoloogia toega versioon.</about>
-    <version>1.9.1</version>
+    <version>1.9.2</version>
     <qgis_minimum_version>3.22</qgis_minimum_version>
     <qgis_maximum_version>4.99</qgis_maximum_version>
     <download_url>https://saaru1.github.io/Urmo-QGIS-pluginad/natura_topo_kontroll.zip</download_url>
